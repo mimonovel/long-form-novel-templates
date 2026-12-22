@@ -16,16 +16,16 @@
 
 ## 模板清单
 
-| 文件 | 用途 | 适用题材 |
+| 中文模板 | English | 用途 |
 | :--- | :--- | :--- |
-| [`templates/01-character-knowledge-ledger.md`](./templates/01-character-knowledge-ledger.md) | 人物「已确认事实 / 推测 / 尚不知情红线」独立建账 | 悬疑、群像、多视角、权谋、暗恋感情线 |
-| [`templates/02-items-and-foreshadowing-tracker.md`](./templates/02-items-and-foreshadowing-tracker.md) | 关键物品归属与损毁状态 + 伏笔最早揭示章号追踪 | 长篇连载、推理伏笔流 |
-| [`templates/03-worldbuilding-five-grid-rules.md`](./templates/03-worldbuilding-five-grid-rules.md) | 用「生效范围 / 可见结果 / 代价 / 例外」五格写活世界观 | 西幻、玄幻、科幻、规则怪谈 |
-| [`templates/04-chapter-settlement-checklist.md`](./templates/04-chapter-settlement-checklist.md) | 每章收工 5 分钟定稿增量与更新前三检清单 | 日更网文、断更重启旧稿 |
+| [人物知情表](./templates/01-character-knowledge-ledger.zh-CN.md) | [Character knowledge ledger](./templates/01-character-knowledge-ledger.md) | 区分人物已确认的事实、推测和尚未得知的秘密，标出原文出处。 |
+| [物品与伏笔追踪表](./templates/02-items-and-foreshadowing-tracker.zh-CN.md) | [Items and foreshadowing tracker](./templates/02-items-and-foreshadowing-tracker.md) | 记录道具去向和损耗，区分读者与角色所知，标记伏笔最早揭晓时点。 |
+| [世界观规则五格表](./templates/03-worldbuilding-five-grid-rules.zh-CN.md) | [Worldbuilding rules](./templates/03-worldbuilding-five-grid-rules.md) | 写清规则的生效范围、可见结果、代价和例外。 |
+| [章末五分钟检查清单](./templates/04-chapter-settlement-checklist.zh-CN.md) | [Five-minute chapter checklist](./templates/04-chapter-settlement-checklist.md) | 记录本章变化，完成五项检查，给下一章留一个开场动作。 |
 
 ## 使用方法
 
-1. 直接克隆或下载 `templates/` 目录，放入你的 **Obsidian 仓库**、**Notion 页面** 或本地书稿文件夹；
+1. 从上表选择中文版（`.zh-CN.md`），复制到 **Obsidian** 或本地书稿目录，也可以导入 **Notion**。把示例行替换成自己的故事；
 2. 不要一口气填完全书设定——只填接下来 3 章会出场的人物、物品与规则；
 3. 每写完一章，只更新本章真正发生不可逆变化的那几行。
 
@@ -37,4 +37,4 @@
 
 ## 许可协议
 
-本模板库采用 CC0 协议开源，欢迎任意复制、修改并用于个人或商业小说创作。
+本模板库采用 [CC0 1.0 通用](./LICENSE)。你可以复制、修改模板，用于个人或商业小说创作。

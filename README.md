@@ -16,16 +16,16 @@ These minimal, state-machine-inspired Markdown templates strip away decorative f
 
 ## Included Templates
 
-| File | Purpose | Best For |
+| English template | 简体中文 | What to track |
 | :--- | :--- | :--- |
-| [`templates/01-character-knowledge-ledger.md`](./templates/01-character-knowledge-ledger.md) | Track what each character **knows**, **suspects**, and **must NOT know yet** | Mystery, ensemble casts, multiple POVs |
-| [`templates/02-items-and-foreshadowing-tracker.md`](./templates/02-items-and-foreshadowing-tracker.md) | Track item custody/damage status & earliest reveal chapter for clues | Long-form serialization, puzzle plots |
-| [`templates/03-worldbuilding-five-grid-rules.md`](./templates/03-worldbuilding-five-grid-rules.md) | Define world rules by scope, visible effect, cost, and strict exceptions | Fantasy, sci-fi, hard-magic systems |
-| [`templates/04-chapter-settlement-checklist.md`](./templates/04-chapter-settlement-checklist.md) | 5-minute end-of-chapter delta log so you never forget where a book paused | Daily serials & returning to paused drafts |
+| [Character knowledge ledger](./templates/01-character-knowledge-ledger.md) | [人物知情表](./templates/01-character-knowledge-ledger.zh-CN.md) | Separate facts from guesses and secrets. Cite the chapter where each fact was learned. |
+| [Items and foreshadowing tracker](./templates/02-items-and-foreshadowing-tracker.md) | [物品与伏笔追踪表](./templates/02-items-and-foreshadowing-tracker.zh-CN.md) | Track custody and damage, who knows each clue, and when it can pay off. |
+| [Worldbuilding rules](./templates/03-worldbuilding-five-grid-rules.md) | [世界观规则五格表](./templates/03-worldbuilding-five-grid-rules.zh-CN.md) | Define the scope, visible effect, cost, and exceptions for each rule. |
+| [Five-minute chapter checklist](./templates/04-chapter-settlement-checklist.md) | [章末五分钟检查清单](./templates/04-chapter-settlement-checklist.zh-CN.md) | Log changes, run five continuity checks, and leave a starting point for the next scene. |
 
 ## Quick Start
 
-1. Copy the `templates/` folder into your **Obsidian** vault, **Notion** workspace, or local manuscript directory.
+1. Choose a language above. Copy the Markdown files into **Obsidian** or your manuscript folder, or import them into **Notion**. Replace the example rows with your own story details.
 2. Fill in only the characters, items, and rules that appear in your **next 3 chapters** (never build an encyclopaedia upfront).
 3. After finishing a chapter, spend 3–5 minutes updating only the rows that irreversibly changed.
 
@@ -37,4 +37,4 @@ These minimal, state-machine-inspired Markdown templates strip away decorative f
 
 ## License
 
-[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) — free to copy, adapt, and use in any personal or commercial fiction project.
+[CC0 1.0 Universal](./LICENSE) — free to copy, adapt, and use in any personal or commercial fiction project.
