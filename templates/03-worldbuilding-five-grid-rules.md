@@ -1,15 +1,16 @@
-# 世界观硬规则五格表（Five-Grid Worldbuilding Rules）
+# Five-field worldbuilding rules
 
-> 使用建议：如果一条设定连续三章都没有限制过人物的选择，先把它降级为背景装饰，不要继续扩写百科。好用的世界观一定包含「代价」和「例外」。
+> If a rule has not shaped a character’s choices in three chapters, consider moving it to background notes. Keep the cost and any exceptions close at hand.
 
-## 规则清单
+## Rules in play
 
-| 规则名称 (Rule) | 生效范围 (Scope) | 可见结果 (Visible Effect) | 代价 / 硬限制 (Cost / Limit) | 已知例外 (Strict Exception) |
+| Rule | When and to whom it applies | Visible effect | Cost or limit | Exception |
 | :--- | :--- | :--- | :--- | :--- |
-| 灰焰契约铁律 | 所有灰塔契约者在夜间施术 | 引燃高热灰焰，可击穿重甲 | 单夜超过 2 次必触发 ≥3 小时暂时失明，常规药剂无效 | 佩戴灰塔长老印戒可转嫁代价（需在手） |
-| 钟楼第十三下禁令 | 边境小城居民与守夜人 | 午夜响至第十三声时全城戒严封路 | 滞留钟楼广场者次日会被巡夜司拘押审查 | 持城主府特许通关文书可免查 |
-| （填入世界观核心规则） | | | | |
+| Gray Flame Pact | Gray Tower oathkeepers casting at night | Gray fire burns through heavy armor. | A third casting in one night causes at least three hours of blindness. Ordinary remedies fail. | Wearing the elder’s signet ring transfers the cost to someone else. |
+| Thirteenth chime | Residents and night watch of the border town | At the thirteenth stroke of midnight, the watch closes every road. | Anyone still in the clock tower square faces detention and questioning the next day. | A special pass from the governor exempts its holder from questioning. |
+| Your rule | | | | |
 
-## 组织 / 地点快速挂靠格式
-- **地点名**：进入成本是什么？谁掌控这里的通行与信息优势？夜晚有什么额外限制？
-- **组织名**：权力来源是什么？绝对不可违背的禁忌是什么？背叛的惩罚是什么？
+## Places and factions
+
+- **Place** — What does entry cost? Who controls access and information? What changes after dark?
+- **Faction** — Where does its power come from? What is its one absolute taboo? What happens to a traitor?

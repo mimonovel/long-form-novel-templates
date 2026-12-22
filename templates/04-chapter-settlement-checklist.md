@@ -1,29 +1,36 @@
-# 章末五分钟定稿与防穿帮清单（Chapter Settlement Checklist）
+# Five-minute chapter checklist
 
-> 使用建议：不要只记“今日写了 3000 字”。每章写完花 5 分钟填完下面四块，下次隔一周甚至一个月重新打开书稿，也能在 2 分钟内无缝接回状态。
+> At the end of each chapter, record what changed. When you return to the manuscript, start with the final section.
 
-## 本章基本信息
-- **卷 / 章**：第 ___ 卷 · 第 ___ 章《____________》
-- **叙事视角**：____________________
+## Chapter details
 
-## 一、本章不可逆事实（限 3 条以内）
-1. 
-2. 
-3. 
+- **Volume and chapter** — Volume ___ · Chapter ___ · Title ____________
+- **Point of view** — ____________________
 
-## 二、需要同步回设定库的变更（无变化写“无”）
-- **人物位置 / 伤势 / 关系变化**：
-- **人物新得知的秘密（解除哪条红线）**：
-- **物品易主 / 损毁 / 新获**：
-- **伏笔新增 / 推进 / 回收**：
+## 1. What cannot be undone? (Up to three facts)
 
-## 三、发布 / 定稿前五项硬检查
-- [ ] **称谓与身份**：人名、昵称、职位、阵营有无写串？
-- [ ] **时空衔接**：开场时间、天气、伤势是否与上一章结尾连续？
-- [ ] **道具归属**：出场道具是否确实在对应角色手中、且状态完好？
-- [ ] **信息边界**：是否有配角说出了他尚未得知的秘密或后期剧透？
-- [ ] **规则与占位符**：世界观代价是否兑现？草稿里是否残留 `TODO / XXX / AI套话`？
+1. ______
+2. ______
+3. ______
 
-## 四、留给下一章的开场入口
-- **下一场戏从哪个具体动作 / 问题开始**：
-- **本章留下的作者意图（不写给读者看，只提醒自己）**：
+## 2. Update your story notes
+
+Write “none” where nothing changed.
+
+- **Locations, injuries, or relationships** —
+- **Secrets learned and who learned them** —
+- **Items acquired, transferred, or damaged** —
+- **Clues planted, developed, or resolved** —
+
+## 3. Check before publishing
+
+- [ ] **Identity** — Are names, nicknames, titles, and allegiances consistent?
+- [ ] **Time and place** — Do the opening time, weather, and injuries follow from the previous ending?
+- [ ] **Possessions** — Does each character have the object they use? Does it still work?
+- [ ] **Knowledge** — Has anyone revealed a secret they have yet to learn?
+- [ ] **Rules and cleanup** — Have characters paid the cost of each rule? Remove stray TODOs, XXX markers, and generic AI filler.
+
+## 4. Leave a starting point for the next chapter
+
+- **Opening action or question** —
+- **Private note to yourself about the scene’s purpose** —

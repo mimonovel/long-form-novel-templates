@@ -1,19 +1,19 @@
-# 关键物品归属与伏笔追踪表（Items & Foreshadowing Tracker）
+# Items and foreshadowing tracker
 
-> 使用建议：每一件影响剧情的关键道具只允许有一个「当前归属」；每一条重要伏笔都写清「最早允许揭晓的章号」，防止写顺手提前剧透。
+> Give each important object one current location. For each clue, mark the earliest chapter when you can reveal what it means.
 
-## 一、关键物品归属与损毁状态
+## Where is each item?
 
-| 物品名 (Item) | 当前状态 (Condition) | 当前持有者 / 位置 (Custody) | 上次变动章号 (Last Changed) | 备注与损耗规则 (Notes) |
+| Item | Condition | Current holder or location | Last change | Constraints |
 | :--- | :--- | :--- | :--- | :--- |
-| 钟楼铜钥匙 | 完好 | 林晚棠（风衣内袋） | 第 21 章锁门后收回 | 需交接动作才能易主 |
-| 灰塔长老印戒 | 完好（已典当） | 王都拍卖行保险库 | 第 40 章典当换通行令 | 第 70 章拍卖会前主角无法使用 |
-| （填入关键道具） | | | | |
+| Original brass key to the clock tower | Intact | Lin Wantang’s inside coat pocket | Chapter 21, pocketed after locking the door | Show the handoff before another character uses it. |
+| Gray Tower elder’s signet ring | Intact, pawned | Auction house vault in the capital | Chapter 40, pawned for a travel permit | Unavailable until the auction in Chapter 70. |
+| Your item | | | | |
 
-## 二、活跃伏笔与揭示时点锁
+## When can each clue pay off?
 
-| 伏笔名称 (Clue / Setup) | 埋下章号 (Planted) | 读者已知 (Reader Knows) | 角色已知范围 (Who Knows) | 最早解锁章号 (Earliest Reveal) | 下次触发条件 (Next Trigger) |
+| Open question | Planted | What readers know | What characters know | Earliest reveal | Next trigger |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 未来来信的真实寄件人 | 第 1 章 | 知道信来自一年后 | 仅林晚棠知道日期 | 第 60 章 | 钟楼修缮档案曝光 |
-| 弟弟口袋里的第二把铜钥匙 | 第 47 章 | 与姐姐同步发现 | 林晚棠刚发现，暂未拆穿 | 第 52 章 | 弟弟再次独自靠近钟楼 |
-| （填入未回收伏笔） | | | | | |
+| Who sent the letter from the future? | Chapter 1 | The letter is dated a year ahead. | Only Lin Wantang knows the date. | Chapter 60 | The clock tower repair records surface. |
+| Why did the brother have a duplicate key made? | Chapter 47 | He has a second brass key in his pocket. | Lin Wantang has seen the key but does not know why he has it. | Chapter 52 | He approaches the tower alone again. |
+| Your clue | | | | | |

@@ -1,19 +1,21 @@
-# 人物已知 / 尚不知情红线账本（Character Knowledge Ledger）
+# Character knowledge ledger
 
-> 使用建议：开写新章前扫一眼「尚不知情红线」列，确保该角色的台词与内心独白绝不越界。
+> Before drafting, check what each viewpoint character cannot know yet. Keep those facts out of their dialogue and inner thoughts.
 
-## 作品信息
-- **作品名 / Title**：《示例：雨夜来信》
-- **截至章号 / Up to Chapter**：第 47 章
+## Manuscript
 
-## 认知状态表
+- **Title** — *A Letter in the Rain* (example)
+- **Through** — Chapter 47
 
-| 人物 (Character) | 当前已确认事实 (Confirmed Facts) | 当前推测/传闻 (Suspicions) | 尚不知情红线 (Must NOT Know Yet) | 原文出处 (Evidence) |
+## Who knows what?
+
+| Character | Confirmed facts | Suspicions or rumors | Must not know yet | Evidence |
 | :--- | :--- | :--- | :--- | :--- |
-| 林晚棠（姐姐） | 收到来自一年后的匿名信；钟楼铜钥匙在风衣内袋 | 寄信人可能熟悉钟楼构造 | 弟弟已私配第二把备用钥匙 | 第 3 章、第 21 章 |
-| 林叙白（弟弟） | 姐姐雨夜藏起一封信；全城忌讳第十三下钟声 | 姐姐有事隐瞒自己 | 信件落款日期来自一年后（严禁提前说破） | 第 14 章 |
-| （填入你的角色） | | | | |
+| Lin Wantang (older sister) | She received an anonymous letter dated a year ahead. The clock tower key is in her coat. Her brother has a second key. | The sender may know the layout of the tower. | Why her brother had a duplicate made | Chapters 3, 21, 47 |
+| Lin Xubai (younger brother) | His sister hid a letter on a rainy night. The town fears the thirteenth chime. | His sister is keeping something from him. | The date on the letter is a year in the future. | Chapter 14 |
+| Your character | | | | |
 
-## 信息差自查问题
-1. 本章出场人物说出的每一条关键情报，都能在「当前已确认事实」里找到来源吗？
-2. 如果某个角色在本章得知了新秘密，是否已在定稿后把它从「红线」移入「已确认」？
+## Continuity check
+
+1. For each important claim a character makes, can you point to the scene where they learned it? If they are guessing, does the scene make that clear?
+2. When someone learns a secret, move it to confirmed facts and record the chapter.
