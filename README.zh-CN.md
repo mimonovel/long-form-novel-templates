@@ -1,5 +1,7 @@
 # 长篇小说防吃书设定库模板（Markdown / Obsidian / Notion 通用）
 
+[![版本](https://img.shields.io/github/v/release/mimonovel/long-form-novel-templates?label=%E7%89%88%E6%9C%AC&color=2563eb)](https://github.com/mimonovel/long-form-novel-templates/releases/latest) [![累计下载](https://img.shields.io/github/downloads/mimonovel/long-form-novel-templates/total?label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&color=087f70)](https://github.com/mimonovel/long-form-novel-templates/releases) [![许可证](https://img.shields.io/github/license/mimonovel/long-form-novel-templates?label=%E8%AE%B8%E5%8F%AF%E8%AF%81&color=6554b3)](./LICENSE)
+
 > 一套专为十万字以上长篇、悬疑群像与强世界观作品设计的「最小可用状态机设定模板」——砍掉无用百科字段，只保留真正影响下一章剧情与防穿帮的核心状态。
 
 [English README](./README.md)

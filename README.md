@@ -1,5 +1,7 @@
 # Long-Form Novel Bible & Anti-Plot-Hole Templates
 
+[![release](https://img.shields.io/github/v/release/mimonovel/long-form-novel-templates?label=release&color=2563eb)](https://github.com/mimonovel/long-form-novel-templates/releases/latest) [![total downloads](https://img.shields.io/github/downloads/mimonovel/long-form-novel-templates/total?label=total%20downloads&color=087f70)](https://github.com/mimonovel/long-form-novel-templates/releases) [![license](https://img.shields.io/github/license/mimonovel/long-form-novel-templates?label=license&color=6554b3)](./LICENSE)
+
 > **Markdown / Obsidian / Notion ready templates for keeping 100k+ word novels consistent — character knowledge ledgers, item custody trackers, five-grid worldbuilding rules, and 5-minute chapter settlement checklists.**
 
 [简体中文说明 (Chinese README)](./README.zh-CN.md)
