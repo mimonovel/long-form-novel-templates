@@ -1,0 +1,1175 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+  />
+  <title>MimoNovel · Continuity Desk</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f7f6f1;
+      color: #193a36;
+      font:
+        16px/1.55 system-ui,
+        sans-serif;
+    }
+    header {
+      background: #103f39;
+      color: white;
+      padding: 18px max(4vw, 16px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    strong {
+      font:
+        bold 23px Georgia,
+        serif;
+      letter-spacing: 0.3px;
+    }
+    main {
+      max-width: 1280px;
+      margin: auto;
+      padding: 26px 4vw 70px;
+    }
+    nav,
+    .tools,
+    .bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    button,
+    .open {
+      border: 1px solid #c3d3ca;
+      border-radius: 7px;
+      background: white;
+      color: #104e43;
+      font: inherit;
+      padding: 8px 13px;
+      cursor: pointer;
+    }
+    button:hover {
+      border-color: #167266;
+      background: #edf7f1;
+    }
+    .primary,
+    [aria-pressed="true"] {
+      background: #166658;
+      color: white;
+      border-color: #166658;
+    }
+    .primary:hover,
+    [aria-pressed="true"]:hover {
+      background: #125046;
+    }
+    :focus-visible {
+      outline: 3px solid #ce802a;
+      outline-offset: 2px;
+    }
+    header button {
+      font-size: 14px;
+    }
+    label {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    input,
+    textarea {
+      padding: 10px;
+      background: #fff;
+      border: 1px solid #bdcfc7;
+      border-radius: 6px;
+      color: #193a36;
+      width: 100%;
+      font:
+        16px/1.45 system-ui,
+        sans-serif;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 78px;
+    }
+    input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      accent-color: #166658;
+      flex-shrink: 0;
+    }
+    section {
+      margin: 22px 0;
+    }
+    .bar {
+      align-items: end;
+      gap: 16px;
+    }
+    .bar label:first-child {
+      flex: 2 1 250px;
+    }
+    .bar label + label {
+      flex: 1 1 130px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 236px), 1fr));
+      gap: 14px;
+    }
+    article {
+      padding: 18px 20px;
+      margin: 14px 0;
+      background: #fff;
+      border: 1px solid #d9e0d9;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px #23332205;
+    }
+    article .tools {
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .remove {
+      color: #913c24;
+      padding: 4px 10px;
+      font-size: 14px;
+    }
+    #notice {
+      font-size: 14px;
+      color: #555f5c;
+    }
+    #flags:not(:empty) {
+      background: #ffedce;
+      padding: 12px 20px;
+      color: #733c14;
+      border-left: 4px solid #bf651f;
+      margin-top: 12px;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 30px;
+      align-items: start;
+    }
+    nav {
+      display: grid;
+      gap: 4px;
+    }
+    nav button {
+      text-align: left;
+      border-color: transparent;
+      background: transparent;
+    }
+    h1 {
+      font:
+        bold 30px/1.3 Georgia,
+        serif;
+      margin: 3px 0 8px;
+    }
+    h2 {
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+    p {
+      margin: 6px 0 16px;
+    }
+    .check {
+      flex-direction: row;
+      align-items: center;
+      padding: 7px 0;
+    }
+    #status {
+      color: #ffdca0;
+      font-size: 14px;
+    }
+    footer {
+      border-top: 1px solid #ccd9d4;
+      margin-top: 30px;
+      padding: 16px 0;
+      color: #576862;
+      font-size: 14px;
+    }
+    @media (max-width: 850px) {
+      .layout {
+        display: block;
+      }
+      nav {
+        display: flex;
+        margin-bottom: 24px;
+        gap: 4px;
+      }
+      nav button {
+        font-size: 14px;
+        padding: 6px 8px;
+        border: 1px solid #c3d3ca;
+      }
+      .bar {
+        gap: 8px;
+      }
+      article {
+        padding: 12px;
+      }
+    }
+  </style>
+  <header>
+    <strong>MimoNovel　/　<span id="brand"></span></strong
+    ><span id="status" role="status"></span>
+    <div class="tools">
+      <button id="lang"></button><button id="restore"></button
+      ><input type="file" accept=".json,application/json" id="file" hidden />
+      <button id="save"></button><button id="md"></button>
+    </div>
+  </header>
+  <main>
+    <div class="bar">
+      <label><span id="booklabel"></span><input id="book" /></label>
+      <label
+        ><span id="chlabel"></span><input id="chapter" inputmode="numeric"
+      /></label>
+      <button id="demo"></button><button id="reset"></button>
+    </div>
+    <p id="notice"></p>
+    <div id="flags" aria-live="polite"></div>
+    <section class="layout">
+      <nav id="nav"></nav>
+      <div id="sheet"></div>
+    </section>
+    <footer id="foot"></footer>
+  </main>
+  <script type="application/json" id="schema">
+[
+  {
+    "title": [
+      "Character knowledge",
+      "人物知情表"
+    ],
+    "tip": [
+      "Before writing dialogue, separate what the speaker witnessed from what they inferred. Keep one row per person and secret. Name the scene where the boundary changes.",
+      "写对白前，分清亲眼所见和个人推断。每个角色对每个秘密各占一行，注明在哪场戏里改变了认知。"
+    ],
+    "tables": [
+      {
+        "cols": [
+          [
+            "Character",
+            "Confirmed",
+            "Suspects",
+            "Still hidden",
+            "Evidence"
+          ],
+          [
+            "人物",
+            "已确认",
+            "推测",
+            "尚不知情",
+            "依据"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "Wantang",
+              "Her brother carries a spare key",
+              "He wants to enter the tower",
+              "Why he made a copy",
+              "47, coat pocket"
+            ],
+            [
+              "Xubai",
+              "His sister hid a letter",
+              "She is protecting someone",
+              "The letter is dated next year",
+              "14, rainstorm"
+            ]
+          ],
+          [
+            [
+              "晚棠",
+              "弟弟有一把备用钥匙",
+              "他想进钟楼",
+              "配钥匙的原因",
+              "47 章，外套口袋"
+            ],
+            [
+              "叙白",
+              "姐姐藏了一封信",
+              "她在保护某人",
+              "信的落款是明年",
+              "14 章，雨夜"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": [
+      "Items & foreshadowing",
+      "物品与伏笔"
+    ],
+    "tip": [
+      "Give copies separate IDs. After a handoff, record the new holder and the scene. A reveal date is a lower bound, not a deadline.",
+      "原件和复制品分开编号。交接后记下新持有人和交接场景。最早揭晓章只是下限，到了也可以暂不揭晓。"
+    ],
+    "tables": [
+      {
+        "cols": [
+          [
+            "Item ID",
+            "Condition",
+            "Holder or location",
+            "Last change",
+            "Constraint"
+          ],
+          [
+            "物品编号",
+            "状态",
+            "持有人或位置",
+            "上次变动",
+            "使用限制"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "K1 · Original",
+              "Intact",
+              "Wantang’s coat",
+              "21, locked the tower",
+              "Show any handoff"
+            ],
+            [
+              "K2 · Copy",
+              "Untried",
+              "Xubai’s pocket",
+              "47, first seen",
+              "May not fit"
+            ]
+          ],
+          [
+            [
+              "K1 · 原钥匙",
+              "完好",
+              "晚棠的风衣",
+              "21 章，锁门后收回",
+              "易主须有交接"
+            ],
+            [
+              "K2 · 备用钥匙",
+              "尚未试用",
+              "叙白口袋",
+              "47 章，首次露面",
+              "未必能开门"
+            ]
+          ]
+        ]
+      },
+      {
+        "cols": [
+          [
+            "Clue",
+            "Planted",
+            "Reader vs. character",
+            "Earliest chapter",
+            "Next trigger",
+            "Status or payoff"
+          ],
+          [
+            "伏笔",
+            "埋设章",
+            "读者与人物的信息差",
+            "最早揭晓章",
+            "下次触发",
+            "状态或回收章"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "Why copy K2?",
+              "47",
+              "Readers and Wantang saw it. Only Xubai knows why.",
+              "52",
+              "He returns alone",
+              "Open"
+            ],
+            [
+              "Sender of the letter",
+              "1",
+              "Readers and Wantang know the date. Xubai does not.",
+              "60",
+              "Repair log appears",
+              "Open"
+            ]
+          ],
+          [
+            [
+              "为何配 K2？",
+              "47",
+              "读者和晚棠看见了钥匙，只有叙白知道原因",
+              "52",
+              "叙白独自折返",
+              "待回收"
+            ],
+            [
+              "未来来信的寄件人",
+              "1",
+              "读者和晚棠知道落款日期，叙白不知道",
+              "60",
+              "修缮档案出现",
+              "待回收"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": [
+      "Worldbuilding rules",
+      "世界观规则五格表"
+    ],
+    "tip": [
+      "Write the choice a rule forces. Check the exception against the character’s actual possessions and permissions before using it.",
+      "写清一条规则怎样改变人物的选择。使用例外之前，先核对角色手中是否真有信物或通行资格。"
+    ],
+    "tables": [
+      {
+        "cols": [
+          [
+            "Rule",
+            "Scope",
+            "Visible effect",
+            "Cost or limit",
+            "Exception"
+          ],
+          [
+            "规则",
+            "生效范围",
+            "可见结果",
+            "代价或限制",
+            "例外"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "Thirteenth chime",
+              "Tower square at midnight",
+              "Guards close the exits",
+              "Anyone left is detained at dawn",
+              "A sealed pass exempts its bearer from detention"
+            ]
+          ],
+          [
+            [
+              "第十三声钟",
+              "午夜的钟楼广场",
+              "守卫封路",
+              "滞留者次日清晨被拘押",
+              "持盖印通行证可免拘押"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": [
+      "Chapter closeout",
+      "章末五分钟检查"
+    ],
+    "tip": [
+      "Duplicate this page for each chapter. Record only changes. Put the next action somewhere you will see it tomorrow.",
+      "每章复制一页。只记本章发生的变化，最后写下一句明天打开文稿就能接着写的动作。"
+    ],
+    "tables": [
+      {
+        "cols": [
+          [
+            "Chapter & POV",
+            "Irreversible event",
+            "Notes to update",
+            "Next opening action"
+          ],
+          [
+            "章节与视角",
+            "不可逆的事实",
+            "待同步的设定",
+            "下一场开场动作"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "47 · Wantang",
+              "She saw K2",
+              "Update 01, 02 and 06",
+              "She follows him into the square"
+            ]
+          ],
+          [
+            [
+              "47 · 晚棠",
+              "她看见了 K2",
+              "更新 01、02、06",
+              "她跟着弟弟走进广场"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": [
+      "Scene timeline",
+      "场景时间线"
+    ],
+    "tip": [
+      "Use story time even for flashbacks. For parallel scenes, compare each person’s previous exit with their next entrance. Include travel time.",
+      "倒叙也按故事实际时间记录。交叉叙事时，对照同一人物上一场的离开时间和下一场的到达时间，算上路程。"
+    ],
+    "tables": [
+      {
+        "cols": [
+          [
+            "Scene & POV",
+            "Story day",
+            "Start",
+            "End",
+            "Place or route",
+            "Who is present"
+          ],
+          [
+            "场次与视角",
+            "故事日",
+            "开始",
+            "结束",
+            "地点或路线",
+            "在场人物"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "47a · Wantang",
+              "Day 6",
+              "23:40",
+              "23:45",
+              "Station",
+              "Both siblings"
+            ],
+            [
+              "48a · Wantang",
+              "Day 6",
+              "23:45",
+              "23:57",
+              "Station to square on foot",
+              "Both, three paces apart"
+            ]
+          ],
+          [
+            [
+              "47a · 晚棠",
+              "第六天",
+              "23:40",
+              "23:45",
+              "车站",
+              "姐弟二人"
+            ],
+            [
+              "48a · 晚棠",
+              "第六天",
+              "23:45",
+              "23:57",
+              "车站步行到广场",
+              "姐弟相隔三步"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": [
+      "Character relationships",
+      "人物关系"
+    ],
+    "tip": [
+      "Track each direction separately. A change of trust needs an observable cue. Record how it affects the next conversation.",
+      "把两人对彼此的态度分开记录。信任发生变化时写下能被看见的动作，再写它如何影响下次对话。"
+    ],
+    "tables": [
+      {
+        "cols": [
+          [
+            "From → to",
+            "Public stance",
+            "Private motive",
+            "Turning point",
+            "Next behavior"
+          ],
+          [
+            "谁对谁",
+            "表面态度",
+            "真实诉求",
+            "转折依据",
+            "下次行动"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "Wantang → Xubai",
+              "Protective",
+              "Find out why he lied",
+              "47, K2 glints",
+              "Follow without asking"
+            ],
+            [
+              "Xubai → Wantang",
+              "Cooperative",
+              "Keep her away from the tower",
+              "14, hidden letter",
+              "Offer to go alone"
+            ]
+          ],
+          [
+            [
+              "晚棠 → 叙白",
+              "仍旧照顾他",
+              "想知道他为何撒谎",
+              "47 章，K2 反光",
+              "先跟踪，暂不质问"
+            ],
+            [
+              "叙白 → 晚棠",
+              "表面配合",
+              "不想让她靠近钟楼",
+              "14 章，藏信",
+              "主动提出独自去"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": [
+      "Revision impact",
+      "改稿影响清单"
+    ],
+    "tip": [
+      "Keep proposed changes separate from canon. Search later chapters for affected names, aliases and objects. Close each row only after rereading the passage.",
+      "待定修改和定稿事实分开记。用人名、别称和物件名搜索后文。重读受影响的段落后再逐行标记完成。"
+    ],
+    "tables": [
+      {
+        "cols": [
+          [
+            "Source",
+            "Old → proposed",
+            "Affected scene",
+            "Repair",
+            "Status"
+          ],
+          [
+            "修改源头",
+            "原文 → 拟改",
+            "受影响场次",
+            "修复动作",
+            "状态"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "47a",
+              "Leaves 23:45 → 23:51",
+              "48a, reaches the square",
+              "Move arrival to 00:03 on day 7 or keep old departure",
+              "Proposed"
+            ],
+            [
+              "47a",
+              "Later departure",
+              "48b, crosses the square",
+              "Check the closed gates and pass rule",
+              "Blocked by 48a"
+            ]
+          ],
+          [
+            [
+              "47a",
+              "23:45 出发 → 23:51",
+              "48a，到达广场",
+              "改成第七天 00:03 到达，或保留原出发时间",
+              "待决定"
+            ],
+            [
+              "47a",
+              "延迟出发",
+              "48b，穿过广场",
+              "核查封路时间与通行证规则",
+              "等 48a 定稿"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": [
+      "Return to a paused draft",
+      "断更续写卡"
+    ],
+    "tip": [
+      "Read the last scene, then fill one card from the viewpoint character’s perspective. Mark guesses as uncertain until you find evidence.",
+      "先读最后一场戏，再从视角人物出发填一张卡。拿不准的地方写「待核」，找到原文再确认。"
+    ],
+    "tables": [
+      {
+        "cols": [
+          [
+            "Last scene",
+            "Where we left off",
+            "Immediate goal",
+            "Do not reveal",
+            "First action back"
+          ],
+          [
+            "上次停笔处",
+            "现场状态",
+            "眼前目标",
+            "暂不能揭晓",
+            "续写第一步"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "47a",
+              "Station, 23:45, K1 in coat",
+              "Stay close to Xubai",
+              "Reason for K2",
+              "Count three steps before following"
+            ]
+          ],
+          [
+            [
+              "47a",
+              "23:45，车站，K1 在风衣里",
+              "跟上叙白",
+              "配 K2 的原因",
+              "默数三步再跟上"
+            ]
+          ]
+        ]
+      }
+    ]
+  }
+]
+  </script>
+  <script>
+    // Keep the sheet definitions in sync with templates/.
+    const sheets = JSON.parse(document.getElementById("schema").textContent),
+      checks = [
+        [
+          "Names, titles and allegiances match the scene.",
+          "称呼、身份和阵营与当前场景一致。",
+        ],
+        [
+          "Time, travel, weather and injuries carry over.",
+          "时间、路程、天气与伤势衔接合理。",
+        ],
+        [
+          "Every prop is in the right hands and still works as described.",
+          "物品归属与损耗能对上。",
+        ],
+        [
+          "Dialogue respects each speaker’s knowledge and the reveal plan.",
+          "台词没有越过人物知情范围或提前揭底。",
+        ],
+        [
+          "Costs are paid, exceptions justified and draft markers removed.",
+          "规则代价已兑现，例外有依据，草稿占位符已清理。",
+        ],
+      ];
+    const $ = (id) => document.getElementById(id);
+    let lang = (document.documentElement.dataset.start || navigator.language).startsWith("zh") ? 1 : 0,
+      active = 0,
+      dirty = false;
+    const tr = (en, zh) => (lang ? zh : en);
+    function blank(table) {
+      return table.cols[0].map(() => "");
+    }
+    function project(sample = false) {
+      return {
+        format: "mimo-continuity-1",
+        title: sample ? tr("A Letter in the Rain", "雨夜来信") : "",
+        chapter: sample ? "47" : "",
+        pages: sheets.map((s) =>
+          s.tables.map((t) =>
+            sample ? t.rows[lang].map((row) => row.slice()) : [blank(t)],
+          ),
+        ),
+        done: checks.map(() => false),
+      };
+    }
+    let doc = project();
+    function el(tag, text, cls) {
+      const n = document.createElement(tag);
+      if (text !== undefined) n.textContent = text;
+      if (cls) n.className = cls;
+      return n;
+    }
+    function button(text, fn, cls) {
+      let b = el("button", text, cls);
+      b.onclick = fn;
+      return b;
+    }
+    function change(value = true) {
+      dirty = value;
+      $("status").textContent = dirty
+        ? tr("Unsaved · save JSON", "未保存 · 请保存 JSON")
+        : "";
+      audit();
+    }
+    function audit() {
+      const issues = [],
+        ids = new Set();
+      doc.pages[1][0].forEach(([key], i) => {
+        const id = key.split("·")[0].trim().toLowerCase();
+        if (id && ids.has(id))
+          issues.push(
+            tr("02 · Duplicate item ID", "02 · 物品编号重复") +
+              " #" +
+              (i + 1) +
+              " · " +
+              key,
+          );
+        if (id) ids.add(id);
+      });
+      doc.pages[1][1].forEach(([clue, , , earliest, , state], i) => {
+        if (
+          !clue ||
+          !/^\d+$/.test(earliest.trim()) ||
+          !/^\d+$/.test(doc.chapter.trim()) ||
+          /^(closed|resolved|已回收)$/i.test(state.trim())
+        )
+          return;
+        if (+earliest > +doc.chapter)
+          issues.push(
+            tr("02 · Hold until chapter ", "02 · 暂缓揭晓，最早章节 ") +
+              earliest +
+              " · " +
+              clue,
+          );
+      });
+      const mins = (x) =>
+        /^([01]\d|2[0-3]):[0-5]\d$/.test(x)
+          ? Number(x.slice(0, 2)) * 60 + Number(x.slice(-2))
+          : null;
+      doc.pages[4][0].forEach(([scene, , start, end], i) => {
+        const a = mins(start.trim()),
+          b = mins(end.trim());
+        if (a !== null && b !== null && a > b)
+          issues.push(
+            tr(
+              "05 · End precedes start. Check midnight crossing.",
+              "05 · 结束早于开始，请核对是否跨日。",
+            ) +
+              " " +
+              (scene || "#" + (i + 1)),
+          );
+      });
+      $("flags").replaceChildren(...issues.map((x) => el("div", x)));
+    }
+    function refresh() {
+      document.documentElement.lang = tr("en", "zh-CN");
+      const labels = {
+        brand: ["Continuity Desk", "长篇写作台账"],
+        lang: ["简体中文", "English"],
+        booklabel: ["Manuscript", "作品名"],
+        chlabel: ["Chapter to check (number)", "待检查章号（数字）"],
+        demo: ["Load example", "加载示例"],
+        reset: ["New project", "新建作品"],
+        save: ["Save JSON", "保存 JSON"],
+        restore: ["Open JSON", "打开 JSON"],
+        md: ["Export Markdown", "导出 Markdown"],
+        notice: [
+          "Offline. No autosave. Save a JSON copy before closing and reopen it to continue. Switching languages changes labels only.",
+          "离线使用，不自动保存。关闭前请保存 JSON，下次打开该文件续写。切换语言只改变界面。",
+        ],
+        foot: [
+          "Checks use entered fields only. They flag duplicate item IDs before ·, pending clues ahead of the selected chapter and end times before start times (HH:MM). Use a number for the earliest reveal and Closed for resolved clues. No manuscript analysis.",
+          "只检查表内字段，提示物品编号（· 前的部分）重复、未到揭晓章和结束时间早于开始时间（HH:MM）。最早揭晓章填数字，完成的伏笔标为「已回收」。不分析小说正文。",
+        ],
+      };
+      for (const [id, pair] of Object.entries(labels))
+        $(id).textContent = pair[lang];
+      $("book").value = doc.title;
+      $("chapter").value = doc.chapter;
+      $("nav").replaceChildren(
+        ...sheets.map((s, i) => {
+          const b = button(
+            String(i + 1).padStart(2, "0") + "  " + s.title[lang],
+            () => {
+              active = i;
+              refresh();
+            },
+          );
+          b.setAttribute("aria-pressed", String(active === i));
+          return b;
+        }),
+      );
+      render();
+      change(dirty);
+    }
+    function render() {
+      const sheet = $("sheet"),
+        s = sheets[active];
+      sheet.replaceChildren(el("h1", s.title[lang]), el("p", s.tip[lang]));
+      s.tables.forEach((t, j) => {
+        const rows = doc.pages[active][j];
+        if (s.tables.length > 1)
+          sheet.append(el("h2", j ? tr("Clues", "伏笔") : tr("Items", "物品")));
+        rows.forEach((row, i) => {
+          const card = el("article"),
+            tools = el("div", undefined, "tools"),
+            grid = el("div", undefined, "grid");
+          tools.append(
+            el("b", "# " + (i + 1)),
+            button(
+              tr("Remove", "移除此行"),
+              () => {
+                if (
+                  row.some(Boolean) &&
+                  !confirm(tr("Remove this entry?", "移除这条记录？"))
+                )
+                  return;
+                rows.splice(i, 1);
+                if (!rows.length) rows.push(blank(t));
+                change();
+                render();
+              },
+              "remove",
+            ),
+          );
+          row.forEach((v, k) => {
+            const label = el("label", t.cols[lang][k]),
+              field = el("textarea");
+            field.rows = 2;
+            field.value = v;
+            field.oninput = () => {
+              row[k] = field.value;
+              change();
+            };
+            label.append(field);
+            grid.append(label);
+          });
+          card.append(tools, grid);
+          sheet.append(card);
+        });
+        sheet.append(
+          button(
+            tr("+ Add entry", "+ 添加记录"),
+            () => {
+              rows.push(blank(t));
+              change();
+              render();
+              sheet
+                .querySelectorAll("article")
+                [
+                  doc.pages[active]
+                    .slice(0, j + 1)
+                    .reduce((n, x) => n + x.length, 0) - 1
+                ].querySelector("textarea")
+                .focus();
+            },
+            "primary",
+          ),
+        );
+      });
+      if (active === 3) {
+        const list = el("article");
+        list.append(
+          el("h2", tr("Current chapter review", "当前章节检查")),
+          el(
+            "p",
+            tr(
+              "One checklist per project snapshot. Save a copy for each chapter.",
+              "每份存档共用一份清单，请按章另存。",
+            ),
+          ),
+        );
+        checks.forEach((c, i) => {
+          const label = el("label", undefined, "check"),
+            box = el("input");
+          box.type = "checkbox";
+          box.checked = doc.done[i];
+          box.onchange = () => {
+            doc.done[i] = box.checked;
+            change();
+          };
+          label.append(box, el("span", c[lang]));
+          list.append(label);
+        });
+        list.append(
+          button(tr("Clear checks", "清空勾选"), () => {
+            doc.done.fill(false);
+            change();
+            render();
+          }),
+        );
+        sheet.append(list);
+      }
+    }
+    function valid(d) {
+      return (
+        d &&
+        d.format === "mimo-continuity-1" &&
+        typeof d.title === "string" &&
+        typeof d.chapter === "string" &&
+        Array.isArray(d.done) &&
+        d.done.length === checks.length &&
+        d.done.every((x) => typeof x === "boolean") &&
+        Array.isArray(d.pages) &&
+        d.pages.length === sheets.length &&
+        d.pages.every(
+          (page, i) =>
+            Array.isArray(page) &&
+            page.length === sheets[i].tables.length &&
+            page.every(
+              (rows, j) =>
+                Array.isArray(rows) &&
+                rows.length > 0 &&
+                rows.every(
+                  (row) =>
+                    Array.isArray(row) &&
+                    row.length === sheets[i].tables[j].cols[0].length &&
+                    row.every((x) => typeof x === "string"),
+                ),
+            ),
+        )
+      );
+    }
+    function replaceProject(next) {
+      if (
+        dirty &&
+        !confirm(tr("Discard unsaved changes?", "放弃尚未保存的更改？"))
+      )
+        return;
+      doc = next;
+      active = 0;
+      dirty = false;
+      refresh();
+    }
+    function escapeMD(x) {
+      return x
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replace(/[\\|`*_\[\]~]/g, (m) => "\\" + m)
+        .replace(/\r?\n/g, "<br>");
+    }
+    function markdown() {
+      const lines = [
+        "# " +
+          escapeMD(doc.title || tr("Untitled", "未命名")) +
+          " · " +
+          escapeMD(doc.chapter),
+      ];
+      const fmt = (row) => "| " + row.join(" | ") + " |";
+      sheets.forEach((s, i) => {
+        lines.push("", "## " + s.title[lang]);
+        s.tables.forEach((t, j) => {
+          const cols = t.cols[lang];
+          lines.push("", fmt(cols), fmt(cols.map(() => "---")));
+          for (const row of doc.pages[i][j])
+            if (row.some(Boolean)) lines.push(fmt(row.map(escapeMD)));
+        });
+        if (i === 3)
+          lines.push(
+            "",
+            ...checks.map(
+              (c, k) => "- [" + (doc.done[k] ? "x" : " ") + "] " + c[lang],
+            ),
+          );
+      });
+      return lines.join("\n") + "\n";
+    }
+    function download(ext, content) {
+      const a = el("a"),
+        blob = new Blob([content], {
+          type:
+            ext === "json" ? "application/json" : "text/markdown;charset=utf-8",
+        });
+      a.href = URL.createObjectURL(blob);
+      a.download =
+        ((doc.title || "novel") + "-" + doc.chapter)
+          .replace(/[^a-zA-Z0-9_\u3400-\u9fff-]/g, "_")
+          .slice(0, 100) +
+        "." +
+        ext;
+      document.body.append(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 30000);
+    }
+    $("book").oninput = (e) => {
+      doc.title = e.target.value;
+      change();
+    };
+    $("chapter").oninput = (e) => {
+      doc.chapter = e.target.value;
+      change();
+    };
+    $("lang").onclick = () => {
+      lang = 1 - lang;
+      refresh();
+    };
+    $("demo").onclick = () => replaceProject(project(true));
+    $("reset").onclick = () => replaceProject(project());
+    $("save").onclick = () => {
+      download("json", JSON.stringify(doc, null, 2));
+      change(false);
+      $("status").textContent = tr("Check your downloads", "请确认下载已完成");
+    };
+    $("md").onclick = () => download("md", markdown());
+    $("restore").onclick = () => $("file").click();
+    $("file").onchange = async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      e.target.value = "";
+      try {
+        const next = JSON.parse(await file.text());
+        if (!valid(next)) throw Error();
+        replaceProject(next);
+      } catch {
+        alert(
+          tr(
+            "Choose a valid Continuity Desk JSON file. Your entries are unchanged.",
+            "请选择有效的台账 JSON 存档。当前记录未改动。",
+          ),
+        );
+      }
+    };
+    window.addEventListener("beforeunload", (e) => {
+      if (dirty) {
+        e.preventDefault();
+        e.returnValue = "";
+      }
+    });
+    refresh();
+  </script>
+</html>
