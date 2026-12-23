@@ -4,6 +4,12 @@
 
 [English README](./README.md)
 
+## 下载 v1.0.0
+
+[下载简体中文版 ZIP](https://github.com/mimonovel/long-form-novel-templates/releases/download/v1.0.0/long-form-novel-templates-v1.0.0-zh-CN.zip) · [下载英文版 ZIP](https://github.com/mimonovel/long-form-novel-templates/releases/download/v1.0.0/long-form-novel-templates-v1.0.0-en.zip)
+
+每个压缩包包含 4 份 Markdown 模板、对应语言的使用指南和 CC0 许可全文。解压后即可使用，无需注册。
+
 ## 为什么这套模板能用得久？
 
 绝大多数精美的长篇设定集都会在写到第 30 章前后弃坑，原因不是作者懒，而是把设定集写成了“不会跟着正文演进的静态百科”：

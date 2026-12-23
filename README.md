@@ -4,6 +4,12 @@
 
 [简体中文说明 (Chinese README)](./README.zh-CN.md)
 
+## Download v1.0.0
+
+[Download English ZIP](https://github.com/mimonovel/long-form-novel-templates/releases/download/v1.0.0/long-form-novel-templates-v1.0.0-en.zip) · [Download Simplified Chinese ZIP](https://github.com/mimonovel/long-form-novel-templates/releases/download/v1.0.0/long-form-novel-templates-v1.0.0-zh-CN.zip)
+
+Each ZIP includes four Markdown templates, a quick-start guide in the selected language, and the CC0 license. Unzip to get started. No account required.
+
 ## Why This Repo Exists
 
 Most long-form novel bibles fail around Chapter 30 — not because writers stop caring, but because static wikis drift away from the actual manuscript:
