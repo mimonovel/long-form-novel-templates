@@ -1,19 +1,39 @@
-# Items and foreshadowing tracker
+# Items & foreshadowing
 
-> Give each important object one current location. For each clue, mark the earliest chapter when you can reveal what it means.
+> Give copies separate IDs. After a handoff, record the new holder and the scene. A reveal date is a lower bound, not a deadline.
 
-## Where is each item?
+**Book** ____  ·  **Through chapter** ____
 
-| Item | Condition | Current holder or location | Last change | Constraints |
-| :--- | :--- | :--- | :--- | :--- |
-| Original brass key to the clock tower | Intact | Lin Wantang’s inside coat pocket | Chapter 21, pocketed after locking the door | Show the handoff before another character uses it. |
-| Gray Tower elder’s signet ring | Intact, pawned | Auction house vault in the capital | Chapter 40, pawned for a travel permit | Unavailable until the auction in Chapter 70. |
-| Your item | | | | |
+## Working copy
 
-## When can each clue pay off?
+### Items
 
-| Open question | Planted | What readers know | What characters know | Earliest reveal | Next trigger |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Who sent the letter from the future? | Chapter 1 | The letter is dated a year ahead. | Only Lin Wantang knows the date. | Chapter 60 | The clock tower repair records surface. |
-| Why did the brother have a duplicate key made? | Chapter 47 | He has a second brass key in his pocket. | Lin Wantang has seen the key but does not know why he has it. | Chapter 52 | He approaches the tower alone again. |
-| Your clue | | | | | |
+| Item ID | Condition | Holder or location | Last change | Constraint |
+| --- | --- | --- | --- | --- |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+### Clues
+
+| Clue | Planted | Reader vs. character | Earliest chapter | Next trigger | Status or payoff |
+| --- | --- | --- | --- | --- | --- |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+
+## Example · A Letter in the Rain
+
+### Items
+
+| Item ID | Condition | Holder or location | Last change | Constraint |
+| --- | --- | --- | --- | --- |
+| K1 · Original | Intact | Wantang’s coat | 21, locked the tower | Show any handoff |
+| K2 · Copy | Untried | Xubai’s pocket | 47, first seen | May not fit |
+
+### Clues
+
+| Clue | Planted | Reader vs. character | Earliest chapter | Next trigger | Status or payoff |
+| --- | --- | --- | --- | --- | --- |
+| Why copy K2? | 47 | Readers and Wantang saw it. Only Xubai knows why. | 52 | He returns alone | Open |
+| Sender of the letter | 1 | Readers and Wantang know the date. Xubai does not. | 60 | Repair log appears | Open |

@@ -1,21 +1,20 @@
-# Character knowledge ledger
+# Character knowledge
 
-> Before drafting, check what each viewpoint character cannot know yet. Keep those facts out of their dialogue and inner thoughts.
+> Before writing dialogue, separate what the speaker witnessed from what they inferred. Keep one row per person and secret. Name the scene where the boundary changes.
 
-## Manuscript
+**Book** ____  ·  **Through chapter** ____
 
-- **Title** — *A Letter in the Rain* (example)
-- **Through** — Chapter 47
+## Working copy
 
-## Who knows what?
+| Character | Confirmed | Suspects | Still hidden | Evidence |
+| --- | --- | --- | --- | --- |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 
-| Character | Confirmed facts | Suspicions or rumors | Must not know yet | Evidence |
-| :--- | :--- | :--- | :--- | :--- |
-| Lin Wantang (older sister) | She received an anonymous letter dated a year ahead. The clock tower key is in her coat. Her brother has a second key. | The sender may know the layout of the tower. | Why her brother had a duplicate made | Chapters 3, 21, 47 |
-| Lin Xubai (younger brother) | His sister hid a letter on a rainy night. The town fears the thirteenth chime. | His sister is keeping something from him. | The date on the letter is a year in the future. | Chapter 14 |
-| Your character | | | | |
+## Example · A Letter in the Rain
 
-## Continuity check
-
-1. For each important claim a character makes, can you point to the scene where they learned it? If they are guessing, does the scene make that clear?
-2. When someone learns a secret, move it to confirmed facts and record the chapter.
+| Character | Confirmed | Suspects | Still hidden | Evidence |
+| --- | --- | --- | --- | --- |
+| Wantang | Her brother carries a spare key | He wants to enter the tower | Why he made a copy | 47, coat pocket |
+| Xubai | His sister hid a letter | She is protecting someone | The letter is dated next year | 14, rainstorm |

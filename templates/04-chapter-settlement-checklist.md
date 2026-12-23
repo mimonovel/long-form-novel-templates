@@ -1,36 +1,25 @@
-# Five-minute chapter checklist
+# Chapter closeout
 
-> At the end of each chapter, record what changed. When you return to the manuscript, start with the final section.
+> Duplicate this page for each chapter. Record only changes. Put the next action somewhere you will see it tomorrow.
 
-## Chapter details
+**Book** ____  ·  **Through chapter** ____
 
-- **Volume and chapter** — Volume ___ · Chapter ___ · Title ____________
-- **Point of view** — ____________________
+## Working copy
 
-## 1. What cannot be undone? (Up to three facts)
+| Chapter & POV | Irreversible event | Notes to update | Next opening action |
+| --- | --- | --- | --- |
+|   |   |   |   |
 
-1. ______
-2. ______
-3. ______
+- [ ] Names, titles and allegiances match the scene.
+- [ ] Time, travel, weather and injuries carry over.
+- [ ] Every prop is in the right hands and still works as described.
+- [ ] Dialogue respects each speaker’s knowledge and the reveal plan.
+- [ ] Costs are paid, exceptions justified and draft markers removed.
 
-## 2. Update your story notes
+**Private note for the next draft** ____
 
-Write “none” where nothing changed.
+## Example · A Letter in the Rain
 
-- **Locations, injuries, or relationships** —
-- **Secrets learned and who learned them** —
-- **Items acquired, transferred, or damaged** —
-- **Clues planted, developed, or resolved** —
-
-## 3. Check before publishing
-
-- [ ] **Identity** — Are names, nicknames, titles, and allegiances consistent?
-- [ ] **Time and place** — Do the opening time, weather, and injuries follow from the previous ending?
-- [ ] **Possessions** — Does each character have the object they use? Does it still work?
-- [ ] **Knowledge** — Has anyone revealed a secret they have yet to learn?
-- [ ] **Rules and cleanup** — Have characters paid the cost of each rule? Remove stray TODOs, XXX markers, and generic AI filler.
-
-## 4. Leave a starting point for the next chapter
-
-- **Opening action or question** —
-- **Private note to yourself about the scene’s purpose** —
+| Chapter & POV | Irreversible event | Notes to update | Next opening action |
+| --- | --- | --- | --- |
+| 47 · Wantang | She saw K2 | Update 01, 02 and 06 | She follows him into the square |

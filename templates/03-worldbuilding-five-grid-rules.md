@@ -1,16 +1,19 @@
-# Five-field worldbuilding rules
+# Worldbuilding rules
 
-> If a rule has not shaped a character’s choices in three chapters, consider moving it to background notes. Keep the cost and any exceptions close at hand.
+> Write the choice a rule forces. Check the exception against the character’s actual possessions and permissions before using it.
 
-## Rules in play
+**Book** ____  ·  **Through chapter** ____
 
-| Rule | When and to whom it applies | Visible effect | Cost or limit | Exception |
-| :--- | :--- | :--- | :--- | :--- |
-| Gray Flame Pact | Gray Tower oathkeepers casting at night | Gray fire burns through heavy armor. | A third casting in one night causes at least three hours of blindness. Ordinary remedies fail. | Wearing the elder’s signet ring transfers the cost to someone else. |
-| Thirteenth chime | Residents and night watch of the border town | At the thirteenth stroke of midnight, the watch closes every road. | Anyone still in the clock tower square faces detention and questioning the next day. | A special pass from the governor exempts its holder from questioning. |
-| Your rule | | | | |
+## Working copy
 
-## Places and factions
+| Rule | Scope | Visible effect | Cost or limit | Exception |
+| --- | --- | --- | --- | --- |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 
-- **Place** — What does entry cost? Who controls access and information? What changes after dark?
-- **Faction** — Where does its power come from? What is its one absolute taboo? What happens to a traitor?
+## Example · A Letter in the Rain
+
+| Rule | Scope | Visible effect | Cost or limit | Exception |
+| --- | --- | --- | --- | --- |
+| Thirteenth chime | Tower square at midnight | Guards close the exits | Anyone left is detained at dawn | A sealed pass exempts its bearer from detention |
